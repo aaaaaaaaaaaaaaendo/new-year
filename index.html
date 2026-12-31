@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>С Новым 2027 Годом! ✨</title>
+<style>
+  :root {
+    --bg: #16090d;
+    --card: #220e15;
+    --gold: #e5c17b;
+    --gold-soft: rgba(229, 193, 123, 0.25);
+    --text: #f7efe6;
+    --muted: #cbb8b2;
+    --font-main: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-serif: Georgia, 'Times New Roman', serif;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; padding: 0;
+    background: radial-gradient(circle at 50% 0%, #2d111a 0%, var(--bg) 70%);
+    color: var(--text);
+    font-family: var(--font-main);
+    overflow-x: hidden;
+  }
+  #sparks { position: fixed; inset: 0; pointer-events: none; z-index: 1; }
+  .wrap { position: relative; z-index: 2; max-width: 720px; margin: 0 auto; padding: 0 20px; }
+  
+  /* Первый экран */
+  .hero {
+    min-height: 100svh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center; padding: 40px 10px;
+  }
+  .music-btn {
+    padding: 12px 22px; border-radius: 30px; border: 1px solid var(--gold-soft);
+    background: rgba(34, 14, 21, 0.75); color: var(--gold); font-size: 13px;
+    letter-spacing: 0.06em; cursor: pointer; margin-bottom: auto; transition: 0.3s;
+  }
+  .music-btn:hover { background: var(--gold); color: var(--bg); }
+  .hero-center { margin: auto 0; }
+  .year-tag {
+    display: inline-block; padding: 6px 16px; border: 1px solid var(--gold-soft);
+    border-radius: 20px; color: var(--gold); font-size: 12px; letter-spacing: 0.15em;
+    text-transform: uppercase; margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-family: var(--font-serif); font-size: clamp(40px, 9vw, 76px);
+    font-weight: 400; margin: 0 0 18px; color: #fff;
+    text-shadow: 0 4px 24px rgba(229, 193, 123, 0.35);
+  }
+  .hero p { font-size: 16px; line-height: 1.8; color: var(--muted); max-width: 520px; margin: 0 auto; }
+  .scroll-hint { margin-top: auto; font-size: 12px; letter-spacing: 0.15em; color: var(--gold); text-transform: uppercase; opacity: 0.85; }
+
+  /* Вступительные слова */
+  .letter-box {
+    margin: 40px auto 90px; padding: clamp(28px, 6vw, 54px);
+    background: linear-gradient(160deg, rgba(45, 17, 26, 0.75), rgba(22, 9, 13, 0.9));
+    border: 1px solid var(--gold-soft); border-radius: 24px; text-align: center;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+  }
+  .letter-box h2 { font-family: var(--font-serif); font-size: clamp(26px, 5vw, 38px); font-weight: 400; color: var(--gold); margin: 0 0 22px; }
+  .letter-box p { font-size: 16px; line-height: 1.9; color: var(--text); margin: 0 0 18px; }
+</style>
+</head>
+<body>
+
+<canvas id="sparks"></canvas>
+
+<div class="wrap">
+  <section class="hero">
+    <button class="music-btn" id="musicBtn" type="button">✨ Включить новогодний вайб</button>
+    <!-- Закинь трек в репозиторий под именем newyear.mp3 -->
+    <audio id="bgAudio" loop preload="auto"><source src="newyear.mp3" type="audio/mpeg"></audio>
+
+    <div class="hero-center">
+      <div class="year-tag">2026 → 2027</div>
+      <h1>С Новым Годом, любимая! 🥂</h1>
+      <p>Этот год подарил мне самое главное — тебя. Листай ниже, там тебя ждёт кое-что особенное.</p>
+    </div>
+
+    <div class="scroll-hint">Листай вниз ↓</div>
+  </section>
+
+  <section class="letter-box">
+    <h2>Несколько тёплых слов перед сюрпризом</h2>
+    <p>ВПИШИ_СЮДА_ПЕРВЫЙ_АБЗАЦ_СВОИХ_СЛОВ (про то, как прошёл ваш 2026 год и как сильно ты её любишь).</p>
+    <p>ВПИШИ_СЮДА_ВТОРОЙ_АБЗАЦ_СВОИХ_СЛОВ (пожелания на 2027 год и про вашу будущую встречу).</p>
+  </section>
