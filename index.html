@@ -4,22 +4,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>С Новым 2027 Годом! ✨</title>
+<title>С Новым 2027 Годом! 🎄</title>
 <style>
   :root {
-    --bg: #16090d;
-    --card: #220e15;
-    --gold: #e5c17b;
-    --gold-soft: rgba(229, 193, 123, 0.25);
-    --text: #f7efe6;
-    --muted: #cbb8b2;
+    --bg: #06140e;
+    --card: #0d241a;
+    --gold: #e6c67c;
+    --emerald-glow: rgba(46, 160, 108, 0.25);
+    --gold-soft: rgba(230, 198, 124, 0.28);
+    --text: #eef6f0;
+    --muted: #b0c9bb;
     --font-main: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     --font-serif: Georgia, 'Times New Roman', serif;
   }
   * { box-sizing: border-box; }
   html, body {
     margin: 0; padding: 0;
-    background: radial-gradient(circle at 50% 0%, #2d111a 0%, var(--bg) 70%);
+    background: radial-gradient(circle at 50% 0%, #133828 0%, var(--bg) 72%);
     color: var(--text);
     font-family: var(--font-main);
     overflow-x: hidden;
@@ -34,30 +35,31 @@
   }
   .music-btn {
     padding: 12px 22px; border-radius: 30px; border: 1px solid var(--gold-soft);
-    background: rgba(34, 14, 21, 0.75); color: var(--gold); font-size: 13px;
+    background: rgba(13, 36, 26, 0.85); color: var(--gold); font-size: 13px;
     letter-spacing: 0.06em; cursor: pointer; margin-bottom: auto; transition: 0.3s;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
   }
   .music-btn:hover { background: var(--gold); color: var(--bg); }
   .hero-center { margin: auto 0; }
   .year-tag {
     display: inline-block; padding: 6px 16px; border: 1px solid var(--gold-soft);
-    border-radius: 20px; color: var(--gold); font-size: 12px; letter-spacing: 0.15em;
-    text-transform: uppercase; margin-bottom: 18px;
+    background: rgba(24, 68, 49, 0.5); border-radius: 20px; color: var(--gold);
+    font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 18px;
   }
   .hero h1 {
     font-family: var(--font-serif); font-size: clamp(40px, 9vw, 76px);
-    font-weight: 400; margin: 0 0 18px; color: #fff;
-    text-shadow: 0 4px 24px rgba(229, 193, 123, 0.35);
+    font-weight: 400; margin: 0 0 18px; color: #ffffff;
+    text-shadow: 0 4px 28px rgba(56, 189, 126, 0.35);
   }
   .hero p { font-size: 16px; line-height: 1.8; color: var(--muted); max-width: 520px; margin: 0 auto; }
-  .scroll-hint { margin-top: auto; font-size: 12px; letter-spacing: 0.15em; color: var(--gold); text-transform: uppercase; opacity: 0.85; }
+  .scroll-hint { margin-top: auto; font-size: 12px; letter-spacing: 0.15em; color: var(--gold); text-transform: uppercase; opacity: 0.9; }
 
   /* Вступительные слова */
   .letter-box {
     margin: 40px auto 90px; padding: clamp(28px, 6vw, 54px);
-    background: linear-gradient(160deg, rgba(45, 17, 26, 0.75), rgba(22, 9, 13, 0.9));
+    background: linear-gradient(160deg, rgba(19, 56, 40, 0.78), rgba(8, 26, 18, 0.92));
     border: 1px solid var(--gold-soft); border-radius: 24px; text-align: center;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), inset 0 0 30px rgba(46, 160, 108, 0.08);
   }
   .letter-box h2 { font-family: var(--font-serif); font-size: clamp(26px, 5vw, 38px); font-weight: 400; color: var(--gold); margin: 0 0 22px; }
   .letter-box p { font-size: 16px; line-height: 1.9; color: var(--text); margin: 0 0 18px; }
@@ -69,13 +71,13 @@
 
 <div class="wrap">
   <section class="hero">
-    <button class="music-btn" id="musicBtn" type="button">✨ Включить новогодний вайб</button>
+    <button class="music-btn" id="musicBtn" type="button">🎄 Включить новогодний вайб</button>
     <!-- Закинь трек в репозиторий под именем newyear.mp3 -->
     <audio id="bgAudio" loop preload="auto"><source src="newyear.mp3" type="audio/mpeg"></audio>
 
     <div class="hero-center">
       <div class="year-tag">2026 → 2027</div>
-      <h1>С Новым Годом, любимая! 🥂</h1>
+      <h1>С Новым Годом, любимая! 🎄</h1>
       <p>Этот год подарил мне самое главное — тебя. Листай ниже, там тебя ждёт кое-что особенное.</p>
     </div>
 
