@@ -28,7 +28,6 @@
   #sparks { position: fixed; inset: 0; pointer-events: none; z-index: 1; }
   .wrap { position: relative; z-index: 2; max-width: 720px; margin: 0 auto; padding: 0 20px; }
   
-  /* Первый экран */
   .hero {
     min-height: 100svh; display: flex; flex-direction: column;
     align-items: center; justify-content: center; text-align: center; padding: 40px 10px;
@@ -54,7 +53,6 @@
   .hero p { font-size: 16px; line-height: 1.8; color: var(--muted); max-width: 520px; margin: 0 auto; }
   .scroll-hint { margin-top: auto; font-size: 12px; letter-spacing: 0.15em; color: var(--gold); text-transform: uppercase; opacity: 0.9; }
 
-  /* Вступительные слова */
   .letter-box {
     margin: 40px auto 90px; padding: clamp(28px, 6vw, 54px);
     background: linear-gradient(160deg, rgba(19, 56, 40, 0.78), rgba(8, 26, 18, 0.92));
@@ -71,14 +69,13 @@
 
 <div class="wrap">
   <section class="hero">
-    <button class="music-btn" id="musicBtn" type="button">🎄 Включить круту песинку!</button>
-    <!-- Закинь трек в репозиторий под именем newyear.mp3 -->
+    <button class="music-btn" id="musicBtn" type="button">🎄 Включить крутую песинку!</button>
     <audio id="bgAudio" loop preload="auto"><source src="newyear.mp3" type="audio/mpeg"></audio>
 
     <div class="hero-center">
       <div class="year-tag">2026 → 2027</div>
       <h1>С Новым Годом, любимая! 🎄</h1>
-      <p>Прошлый год подарил мне тебя, мою кошечку, а этот новый год нам подарит самые лучшие воспоминания!🤍</p>
+      <p>Прошлый год подарил мне тебя, мою кошечку, а этот Новый год подарит нам самые лучшие воспоминания!🤍</p>
     </div>
 
     <div class="scroll-hint">Скроль етот сайт йопт ↓</div>
@@ -87,149 +84,130 @@
   <section class="letter-box">
     <h2>Несколько тёплых слов перед сюрпризом</h2>
     <p>Мой год шёл совсем обычно, пока я не встретил тебя. С тобой у меня самые тёплые, искренние и яркие воспоминания. Мы прошли через многое за столь малое время — всего 100 дней, а как будто прожили вместе года два! Я тебя очень сильно люблю и хочу сказать, что это мой самый лучший год, ведь я попрощался с прошлым и встретил с тобой новый 2027-й, киса!!!</p>
-    <p>Котёночек, желаю тебе провести этот год так, чтобы он был лучше всех предыдущих, и чтобы каждая твоя мечта, которую ты загадала, исполнилась именно в этом году. Желаю нам с тобой провести весь этот год вместе, и я очень хочу скорее встретиться с тобой, как мы оба этого жаждем. Хочу провести все года с тобой, моя маленькая!</p>
+    <p>Котёночек, желаю тебе провести этот год так, чтобы он был лучше всех предыдущих, и чтобы каждая твоя мечта, которую ты загадала, исполнилась именно в этом году. Желаю нам с тобой провести весь этот год вместе, ведь впереди нас ждёт ещё столько всего крутого, а в 2028-м мы наконец-то обнимемся вживую! Хочу провести все года с тобой, моя маленькая!</p>
   </section>
 
   <style>
+  .envelope-sec { padding: 10px 0 110px; text-align: center; }
   .envelope-wrapper {
-    position: relative;
-    max-width: 460px;
-    height: 290px;
-    margin: 40px auto 0;
-    background: #102e21;
-    border: 1px solid var(--gold);
-    border-radius: 16px;
+    position: relative; max-width: 460px; height: 290px; margin: 20px auto 0;
+    background: #102e21; border: 1px solid var(--gold); border-radius: 16px;
     box-shadow: 0 25px 70px rgba(0, 0, 0, 0.7), 0 0 40px var(--emerald-glow);
-    cursor: pointer;
-    overflow: hidden;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: flex-end;
-    padding: 24px 20px 30px;
-    transition: transform 0.3s;
-    -webkit-tap-highlight-color: transparent;
+    cursor: pointer; overflow: hidden; display: flex; flex-direction: column;
+    align-items: center; justify-content: flex-end; padding: 24px 20px 30px;
+    transition: transform 0.3s; -webkit-tap-highlight-color: transparent;
   }
   .envelope-wrapper:active { transform: scale(0.98); }
-
-  /* Верхний треугольный клапан конверта */
   .envelope-flap {
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 165px;
+    position: absolute; top: 0; left: 0; right: 0; height: 165px;
     background: linear-gradient(180deg, #1b4d37 0%, #133828 100%);
     clip-path: polygon(0 0, 100% 0, 50% 100%);
-    border-bottom: 2px solid var(--gold);
-    transform-origin: top;
-    transition: transform 0.6s ease;
-    z-index: 3;
+    border-bottom: 2px solid var(--gold); transform-origin: top;
+    transition: transform 0.6s ease; z-index: 3;
   }
-  .envelope-wrapper.open .envelope-flap {
-    transform: rotateX(180deg);
-    z-index: 1;
-  }
-
-  /* Боковые и нижний сгибы конверта */
+  .envelope-wrapper.open .envelope-flap { transform: rotateX(180deg); z-index: 1; }
   .envelope-pocket {
-    position: absolute;
-    inset: 0;
+    position: absolute; inset: 0;
     background: linear-gradient(145deg, #143b2a, #0a2016);
     clip-path: polygon(0 100%, 0 25%, 50% 62%, 100% 25%, 100% 100%);
-    z-index: 2;
-    pointer-events: none;
+    z-index: 2; pointer-events: none;
   }
-
-  /* Сургучная печать по центру клапана */
   .wax-seal {
-    position: absolute;
-    top: 118px; left: 50%;
-    transform: translateX(-50%);
-    width: 68px; height: 68px;
-    border-radius: 50%;
+    position: absolute; top: 118px; left: 50%; transform: translateX(-50%);
+    width: 68px; height: 68px; border-radius: 50%;
     background: radial-gradient(circle at 30% 30%, #c92a3e, #781220);
-    border: 2px solid var(--gold);
-    display: grid; place-items: center;
-    font-size: 26px;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
-    z-index: 4;
-    transition: opacity 0.3s, transform 0.3s;
+    border: 2px solid var(--gold); display: grid; place-items: center;
+    font-size: 26px; box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    z-index: 4; transition: opacity 0.3s, transform 0.3s;
   }
-  .envelope-wrapper.open .wax-seal {
-    opacity: 0;
-    transform: translateX(-50%) scale(0.5);
-  }
+  .envelope-wrapper.open .wax-seal { opacity: 0; transform: translateX(-50%) scale(0.5); }
+  .envelope-text { position: relative; z-index: 4; text-align: center; }
+  .envelope-text h3 { font-family: var(--font-serif); font-size: 22px; font-weight: 400; color: var(--gold); margin: 0 0 6px; }
+  .envelope-text p { font-size: 13px; color: var(--muted); margin: 0; }
 
-  .envelope-text {
-    position: relative;
-    z-index: 4;
-    text-align: center;
+  /* Скрытый до клика квиз */
+  .quiz-box {
+    display: none; max-width: 560px; margin: 20px auto 0; padding: 32px 20px;
+    background: var(--card); border: 1px solid var(--gold-soft); border-radius: 24px;
+    text-align: center; box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65);
   }
-  .envelope-text h3 {
-    font-family: var(--font-serif);
-    font-size: 22px;
-    font-weight: 400;
-    color: var(--gold);
-    margin: 0 0 6px;
+  .q-progress { font-size: 12px; letter-spacing: 0.14em; color: var(--gold); text-transform: uppercase; margin-bottom: 14px; }
+  .q-title { font-family: var(--font-serif); font-size: clamp(21px, 5.5vw, 27px); margin: 0 0 22px; line-height: 1.35; }
+  .q-options { display: flex; flex-direction: column; gap: 12px; }
+  .q-opt {
+    width: 100%; padding: 16px 18px; border-radius: 14px;
+    border: 1px solid rgba(176, 201, 187, 0.28); background: rgba(255, 255, 255, 0.04);
+    color: var(--text); font-size: 15px; line-height: 1.4; cursor: pointer;
+    transition: 0.2s; text-align: left; -webkit-tap-highlight-color: transparent;
   }
-  .envelope-text p {
-    font-size: 13px;
-    color: var(--muted);
-    margin: 0;
+  .q-opt:active { border-color: var(--gold); background: rgba(46, 160, 108, 0.25); transform: scale(0.99); }
+  .q-feedback { margin-top: 16px; font-size: 14px; color: var(--gold); min-height: 22px; font-weight: 500; }
+  
+  /* Скрытый до финала блок */
+  .final-box { display: none; text-align: center; padding: 10px 4px; }
+  .final-box h3 { font-family: var(--font-serif); font-size: clamp(26px, 6vw, 32px); color: var(--gold); margin: 0 0 14px; line-height: 1.25; }
+  .final-box p { font-size: 16px; line-height: 1.85; color: var(--text); margin: 0 0 26px; }
+  .gold-btn {
+    padding: 15px 30px; border: none; border-radius: 14px;
+    background: linear-gradient(135deg, #f2d58f, #cca14b); color: #06140e;
+    font-size: 15px; font-weight: 600; cursor: pointer;
   }
 </style>
 
-<div class="envelope-wrapper" id="envelope" onclick="openEnvelope()">
-  <div class="envelope-flap"></div>
-  <div class="envelope-pocket"></div>
-  <div class="wax-seal">🎄</div>
-  <div class="envelope-text">
-    <h3>Секретный конверт</h3>
-    <p>Нажми на печать, чтобы открыть 10 вопросов ✨</p>
-  </div>
-</div>
-
-    <!-- Окно с 10 вопросами -->
-    <div class="quiz-box" id="quizBox">
-      <div id="quizContent">
-        <div class="q-progress" id="qProgress">Вопрос 1 из 10</div>
-        <h3 class="q-title" id="qTitle"></h3>
-        <div class="q-options" id="qOptions"></div>
-        <div class="q-feedback" id="qFeedback"></div>
-      </div>
-
-      <!-- Финальное письмо после прохождения -->
-      <div class="final-box" id="finalBox">
-        <div style="font-size: 42px; margin-bottom: 12px;">🎄✨</div>
-        <h3>Ты прошла все 10 вопросов, моя умничка!</h3>
-        <p>ВПИШИ_СЮДА_ФИНАЛЬНОЕ_ПОЗДРАВЛЕНИЕ_ОТ_СЕБЯ</p>
-        <button class="gold-btn" type="button" onclick="location.reload()">Пройти ещё раз 🤍</button>
-      </div>
+<section class="envelope-sec">
+  <div class="envelope-wrapper" id="envelope" onclick="openEnvelope()">
+    <div class="envelope-flap"></div>
+    <div class="envelope-pocket"></div>
+    <div class="wax-seal">🎄</div>
+    <div class="envelope-text">
+      <h3>Секретный конверт</h3>
+      <p>Нажми на печать, чтобы открыть 10 вопросов ✨</p>
     </div>
-  </section>
+  </div>
+
+  <div class="quiz-box" id="quizBox">
+    <div id="quizContent">
+      <div class="q-progress" id="qProgress">Вопрос 1 из 10</div>
+      <h3 class="q-title" id="qTitle"></h3>
+      <div class="q-options" id="qOptions"></div>
+      <div class="q-feedback" id="qFeedback"></div>
+    </div>
+
+    <div class="final-box" id="finalBox">
+      <div style="font-size: 42px; margin-bottom: 12px;">🎄✨</div>
+      <h3>Ты прошла все 10 вопросов, моя умничка!</h3>
+      <p>ВПИШИ_СЮДА_ФИНАЛЬНОЕ_ПОЗДРАВЛЕНИЕ_ОТ_СЕБЯ</p>
+      <button class="gold-btn" type="button" onclick="location.reload()">Пройти ещё раз 🤍</button>
+    </div>
+  </div>
+</section>
 </div>
 
 <script>
-// 1. СПИСОК ИЗ 10 ВОПРОСОВ (можешь поменять любые тексты внутри кавычек)
 var QUESTIONS = [
   { q: "1. Когда началась наша с тобой история?", opts: ["23 сентября", "1 января", "В прошлой жизни"], right: 0, reply: "Дааа, самый лучший день! 🤍" },
   { q: "2. Кто из нас первый влюбился?", opts: ["Конечно ты", "Я сразу же", "Мы оба одновременно"], right: 2, reply: "Это была любовь с первого сообщения!" },
   { q: "3. Как зовут нашего общего «сыночка»?", opts: ["Барсик", "Наша морская свинка", "Пушистик"], right: 1, reply: "Наш легендарный сыночек! 😂" },
   { q: "4. Что я больше всего обожаю в тебе?", opts: ["Твои красивые глаза и улыбку", "Твои рисунки и душу", "Вообще всё целиком!"], right: 2, reply: "Именно так, ты идеальная!" },
   { q: "5. Как мы проводим наши лучшие вечера?", opts: ["Вместе болтаем и играем", "Спим", "Молчим"], right: 0, reply: "Самое тёплое время в сутках ✨" },
-  { q: "6. Что ждёт нас в 2027 году?", opts: ["Наша долгожданная встреча", "Ещё больше счастья вместе", "Всё сразу и даже больше!"], right: 2, reply: "Обязательно сбудется, обещаю!" },
+  { q: "6. Что ждёт нас в новом 2027 году?", opts: ["Ещё больше ярких моментов", "Исполнение всех заветных желаний", "Всё сразу и даже больше!"], right: 2, reply: "Обязательно сбудется, обещаю!" },
   { q: "7. Кто у меня самая талантливая художница?", opts: ["Моя киса", "Какой-то рандом", "Никто"], right: 0, reply: "Горжусь каждым твоим рисунком!" },
   { q: "8. Насколько сильно я тебя люблю?", opts: ["До луны и обратно", "Больше всех на свете", "Бесконечно сильно 🤍"], right: 2, reply: "И с каждым днём всё сильнее!" },
-  { q: "9. Что мы сделаем первым делом при встрече?", opts: ["Крепко-крепко обнимемся", "Пойдём гулять", "Будем смотреть друг на друга"], right: 0, reply: "Буду держать тебя и не отпускать!" },
-  { q: "10. Готова получить моё главное пожелание на 2027 год?", opts: ["Да, киса!!", "Конечно!", "Скорее открывай!"], right: 0, reply: "Открываю финал... ✨" }
+  { q: "9. Кто из нас чаще всех смеётся до слёз?", opts: ["Мы оба 😂", "Никто", "Соседи"], right: 0, reply: "С тобой всегда самый лучший вайб!" },
+  { q: "10. Готова получить моё главное пожелание на Новый год?", opts: ["Да, киса!!", "Конечно!", "Скорее открывай!"], right: 0, reply: "Открываю финал... ✨" }
 ];
 
 var current = 0;
 function openEnvelope() {
-  document.getElementById('envelope').style.display = 'none';
-  var qb = document.getElementById('quizBox');
-  qb.style.display = 'block';
-  qb.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  renderQuestion();
+  var env = document.getElementById('envelope');
+  env.classList.add('open');
+  setTimeout(function() {
+    env.style.display = 'none';
+    var qb = document.getElementById('quizBox');
+    qb.style.display = 'block';
+    qb.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    renderQuestion();
+  }, 650);
 }
 
 function renderQuestion() {
@@ -263,14 +241,12 @@ function renderQuestion() {
   });
 }
 
-// 2. Музыка
 var mBtn = document.getElementById('musicBtn'), audio = document.getElementById('bgAudio');
 mBtn.addEventListener('click', function() {
   if (audio.paused) { audio.play(); mBtn.textContent = '⏸ Пауза'; }
   else { audio.pause(); mBtn.textContent = '🎄 Включить крутую песинку!'; }
 });
 
-// 3. Изумрудные и золотые огоньки гирлянды на фоне
 (function() {
   var c = document.getElementById('sparks'), ctx = c.getContext('2d'), pts = [];
   function resize() {
